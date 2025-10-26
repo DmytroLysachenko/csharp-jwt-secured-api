@@ -1,0 +1,15 @@
+@SecureApiWithJwt_HostAddress = http://localhost:5022
+
+POST {{SecureApiWithJwt_HostAddress}}/auth/login
+Accept: application/json
+Content-Type: application/json
+
+{
+    "username":"user",
+    "password":"user12"
+}
+
+###
+
+GET {{SecureApiWithJwt_HostAddress}}/values/admin
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyIiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiVXNlciIsImp0aSI6Ijk1NTBjYjMzLTUxNzQtNDgzYy04ODdmLWYzMTA4Y2NkMjFmZSIsImV4cCI6MTc2MTQ3NDg2OCwiaXNzIjoiU2VjdXJlQXBpIiwiYXVkIjoiU2VjdXJlQXBpVXNlcnMifQ.Xuj-iU9XzFtnyxzJc4QEUpYi5DjBVPx9spVIMEh0_5M
